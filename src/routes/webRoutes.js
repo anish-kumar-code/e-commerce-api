@@ -1,5 +1,5 @@
 import express from 'express';
-import { loginUser, registerUser } from '../controller/web/authController.js';
+import { loginUser, profile, registerUser } from '../controller/web/authController.js';
 
 const webRouter = express.Router();
 
@@ -9,5 +9,6 @@ const webRouter = express.Router();
 
 webRouter.post('/auth/registeruser', registerUser)
 webRouter.post('/auth/loginuser', loginUser)
+webRouter.post('/profile', profile)
 
 export default webRouter;

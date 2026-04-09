@@ -100,3 +100,28 @@ export const loginUser = async (req, res) => {
         )
     }
 }
+
+export const profile = async (req, res) => {
+    try {
+
+        res.status(500).json(
+            {
+                sucess: true,
+                message: "Profile Details",
+                name: "Abhishek",
+                age: "20",
+                designation: "Software Developer"
+            }
+        )
+
+    } catch (error) {
+        console.log(error);
+        res.status(500).json(
+            {
+                sucess: false,
+                message: "Server Error",
+                error
+            }
+        )
+    }
+}
